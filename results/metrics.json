@@ -1,0 +1,197 @@
+{
+  "architecture": "ResNet-18",
+  "pretraining": "ImageNet-1K V1",
+  "frozen_backbone": true,
+  "seed": 42,
+  "epochs_per_variant": 5,
+  "batch_size": 32,
+  "optimizer": "AdamW",
+  "input_size": [
+    224,
+    224
+  ],
+  "device": "cpu",
+  "rotation": "One cached random rotated view per photo; independent 50% chance of its use per epoch",
+  "best_validation": {
+    "variant": "lr=0.001, rotation=0",
+    "learning_rate": 0.001,
+    "rotation_degrees": 0,
+    "epoch": 5,
+    "train_loss": 1.1016753478816865,
+    "validation_loss": 1.26044499874115,
+    "validation_accuracy": 0.6154949784791965,
+    "validation_macro_f1": 0.5771785362475428,
+    "seconds": 0.11546660000021802
+  },
+  "test": {
+    "loss": 1.2184326764847282,
+    "accuracy": 0.6217765042979942,
+    "macro_f1": 0.5750045256652203
+  },
+  "number_of_test_images": 698,
+  "by_style": {
+    "Achaemenid architecture": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 10.0
+    },
+    "American Foursquare architecture": {
+      "precision": 0.3181818181818182,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.45161290322580644,
+      "support": 9.0
+    },
+    "American craftsman style": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5172413793103449,
+      "f1-score": 0.6382978723404256,
+      "support": 29.0
+    },
+    "Ancient Egyptian architecture": {
+      "precision": 0.9393939393939394,
+      "recall": 0.96875,
+      "f1-score": 0.9538461538461539,
+      "support": 32.0
+    },
+    "Art Deco architecture": {
+      "precision": 0.5238095238095238,
+      "recall": 0.4074074074074074,
+      "f1-score": 0.4583333333333333,
+      "support": 54.0
+    },
+    "Art Nouveau architecture": {
+      "precision": 0.494949494949495,
+      "recall": 0.7424242424242424,
+      "f1-score": 0.593939393939394,
+      "support": 66.0
+    },
+    "Baroque architecture": {
+      "precision": 0.7073170731707317,
+      "recall": 0.8285714285714286,
+      "f1-score": 0.7631578947368421,
+      "support": 35.0
+    },
+    "Bauhaus architecture": {
+      "precision": 0.35294117647058826,
+      "recall": 0.46153846153846156,
+      "f1-score": 0.4,
+      "support": 13.0
+    },
+    "Beaux-Arts architecture": {
+      "precision": 0.45454545454545453,
+      "recall": 0.5172413793103449,
+      "f1-score": 0.4838709677419355,
+      "support": 29.0
+    },
+    "Byzantine architecture": {
+      "precision": 0.4375,
+      "recall": 0.4375,
+      "f1-score": 0.4375,
+      "support": 16.0
+    },
+    "Chicago school architecture": {
+      "precision": 0.6,
+      "recall": 0.6521739130434783,
+      "f1-score": 0.625,
+      "support": 23.0
+    },
+    "Colonial architecture": {
+      "precision": 0.7222222222222222,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.6190476190476191,
+      "support": 24.0
+    },
+    "Deconstructivism": {
+      "precision": 0.9411764705882353,
+      "recall": 0.5517241379310345,
+      "f1-score": 0.6956521739130435,
+      "support": 29.0
+    },
+    "Edwardian architecture": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 11.0
+    },
+    "Georgian architecture": {
+      "precision": 0.5555555555555556,
+      "recall": 0.21739130434782608,
+      "f1-score": 0.3125,
+      "support": 23.0
+    },
+    "Gothic architecture": {
+      "precision": 0.7272727272727273,
+      "recall": 1.0,
+      "f1-score": 0.8421052631578947,
+      "support": 16.0
+    },
+    "Greek Revival architecture": {
+      "precision": 0.53125,
+      "recall": 0.6938775510204082,
+      "f1-score": 0.6017699115044248,
+      "support": 49.0
+    },
+    "International style": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5161290322580645,
+      "f1-score": 0.5818181818181818,
+      "support": 31.0
+    },
+    "Novelty architecture": {
+      "precision": 0.8787878787878788,
+      "recall": 0.9354838709677419,
+      "f1-score": 0.90625,
+      "support": 31.0
+    },
+    "Palladian architecture": {
+      "precision": 1.0,
+      "recall": 0.058823529411764705,
+      "f1-score": 0.1111111111111111,
+      "support": 17.0
+    },
+    "Postmodern architecture": {
+      "precision": 0.48,
+      "recall": 0.5,
+      "f1-score": 0.4897959183673469,
+      "support": 24.0
+    },
+    "Queen Anne architecture": {
+      "precision": 0.7580645161290323,
+      "recall": 0.734375,
+      "f1-score": 0.746031746031746,
+      "support": 64.0
+    },
+    "Romanesque architecture": {
+      "precision": 0.6,
+      "recall": 0.375,
+      "f1-score": 0.46153846153846156,
+      "support": 16.0
+    },
+    "Russian Revival architecture": {
+      "precision": 0.5806451612903226,
+      "recall": 0.75,
+      "f1-score": 0.6545454545454545,
+      "support": 24.0
+    },
+    "Tudor Revival architecture": {
+      "precision": 0.625,
+      "recall": 0.6521739130434783,
+      "f1-score": 0.6382978723404256,
+      "support": 23.0
+    },
+    "accuracy": 0.6217765042979942,
+    "macro avg": {
+      "precision": 0.6224778538280343,
+      "recall": 0.5934908398012189,
+      "f1-score": 0.5750045256652203,
+      "support": 698.0
+    },
+    "weighted avg": {
+      "precision": 0.6413056169346493,
+      "recall": 0.6217765042979942,
+      "f1-score": 0.6073504072574458,
+      "support": 698.0
+    }
+  }
+}

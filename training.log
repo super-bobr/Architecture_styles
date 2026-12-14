@@ -1,0 +1,27 @@
+cpu: 4648 photos across 25 styles; extracting original train features.
+Extracting one randomly rotated view per training photo (up to ±15°).
+Extracting validation features.
+lr=0.0001, rotation=0: best validation macro-F1 0.2950
+lr=0.0003, rotation=0: best validation macro-F1 0.4642
+lr=0.001, rotation=0: best validation macro-F1 0.5772
+lr=0.0001, rotation=15: best validation macro-F1 0.2935
+lr=0.0003, rotation=15: best validation macro-F1 0.4622
+lr=0.001, rotation=15: best validation macro-F1 0.5727
+{
+  "best_validation": {
+    "variant": "lr=0.001, rotation=0",
+    "learning_rate": 0.001,
+    "rotation_degrees": 0,
+    "epoch": 5,
+    "train_loss": 1.1016753478816865,
+    "validation_loss": 1.26044499874115,
+    "validation_accuracy": 0.6154949784791965,
+    "validation_macro_f1": 0.5771785362475428,
+    "seconds": 0.11546660000021802
+  },
+  "test": {
+    "loss": 1.2184326764847282,
+    "accuracy": 0.6217765042979942,
+    "macro_f1": 0.5750045256652203
+  }
+}

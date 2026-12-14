@@ -1,0 +1,26 @@
+actual / predicted,Achaemenid architecture,American Foursquare architecture,American craftsman style,Ancient Egyptian architecture,Art Deco architecture,Art Nouveau architecture,Baroque architecture,Bauhaus architecture,Beaux-Arts architecture,Byzantine architecture,Chicago school architecture,Colonial architecture,Deconstructivism,Edwardian architecture,Georgian architecture,Gothic architecture,Greek Revival architecture,International style,Novelty architecture,Palladian architecture,Postmodern architecture,Queen Anne architecture,Romanesque architecture,Russian Revival architecture,Tudor Revival architecture
+Achaemenid architecture,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Foursquare architecture,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+American craftsman style,0,7,15,0,0,0,0,1,0,0,0,0,0,0,0,0,4,0,1,0,0,1,0,0,0
+Ancient Egyptian architecture,1,0,0,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Art Deco architecture,1,1,2,0,22,9,1,4,2,1,6,0,0,0,1,2,1,0,0,0,1,0,0,0,0
+Art Nouveau architecture,0,0,0,0,3,49,0,0,2,2,1,1,0,0,0,0,2,0,0,0,0,2,0,2,2
+Baroque architecture,0,0,0,0,0,0,29,0,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0
+Bauhaus architecture,0,1,0,0,1,1,0,6,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0
+Beaux-Arts architecture,0,0,0,0,0,4,2,0,15,0,0,0,0,0,0,0,7,0,0,0,1,0,0,0,0
+Byzantine architecture,0,0,0,0,0,6,0,0,1,7,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+Chicago school architecture,0,1,0,0,3,0,0,1,0,0,15,0,0,0,0,0,0,0,0,0,3,0,0,0,0
+Colonial architecture,0,0,0,0,0,0,1,0,0,3,0,13,0,0,0,0,2,0,0,0,0,0,1,4,0
+Deconstructivism,0,0,0,0,3,2,0,3,0,0,0,0,16,0,0,0,0,1,1,0,2,0,0,0,1
+Edwardian architecture,0,0,0,0,0,7,1,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Georgian architecture,0,0,0,0,1,6,0,0,2,0,0,0,0,0,5,0,6,0,1,0,0,1,0,0,1
+Gothic architecture,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0,0
+Greek Revival architecture,0,3,0,0,0,1,2,0,3,0,0,0,0,0,0,0,34,0,0,0,0,4,0,2,0
+International style,0,0,0,0,4,1,0,1,0,0,2,0,0,0,0,0,0,16,1,0,6,0,0,0,0
+Novelty architecture,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,29,0,0,0,0,0,0
+Palladian architecture,0,0,0,0,1,3,2,0,2,0,0,1,0,0,2,0,3,0,0,1,0,2,0,0,0
+Postmodern architecture,0,0,0,0,3,0,0,1,0,0,1,0,0,0,0,0,0,7,0,0,12,0,0,0,0
+Queen Anne architecture,0,2,1,0,1,4,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,47,0,2,3
+Romanesque architecture,0,0,0,0,0,2,1,0,0,1,0,1,0,0,0,4,0,0,0,0,0,0,6,1,0
+Russian Revival architecture,0,0,0,0,0,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,18,1
+Tudor Revival architecture,0,0,0,1,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,15

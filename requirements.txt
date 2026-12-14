@@ -1,0 +1,7 @@
+torch>=2.6
+torchvision>=0.21
+numpy
+Pillow
+scikit-learn
+matplotlib
+ipython

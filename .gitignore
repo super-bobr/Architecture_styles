@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+dataset/
+*.zip
+
+*.pt
+*.docx
+*.pdf
+.env*
+*.pem
+*.key
+reproduction/
